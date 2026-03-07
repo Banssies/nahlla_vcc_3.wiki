@@ -1,3 +1,12 @@
+## 🌸 Navigation
+
+<p align="center">
+  <a href="HOME.md">🏠 Home</a> •
+  <a href="DESCRIPTION.md">✨ Description</a> •
+  <a href="USAGE.md">🌷 Usage</a> •
+  <a href="CONTRIBUTING.md">🌿 Contributing</a> •
+  <a href="CREDITS.md">🌙 Credits</a>
+</p>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=F8C8DC&height=180&section=header&text=Aether&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
