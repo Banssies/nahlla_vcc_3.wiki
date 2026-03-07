@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=24&pause=1000&color=F4B6C2&center=true&vCenter=true&width=700&lines=gentle+technology+for+human+minds;small+steps+soft+systems+thoughtful+design;Aether+%E2%9C%A6+support+without+pressure" alt="Typing SVG" />
+</p>
 ## 🌸 Navigation
 
 <p align="center">
